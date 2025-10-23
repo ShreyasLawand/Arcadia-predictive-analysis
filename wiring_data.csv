@@ -1,0 +1,8 @@
+Wire_ID,Start_Node,End_Node,Wire_Length,Current_Amp,Voltage_V,Resistance_Ohm,Status
+W1,Battery,Relay1,450,12,12,0.8,OK
+W2,Relay1,Motor,800,15,12,0.5,OK
+W3,Motor,Ground,600,15,0,0.4,OK
+W4,Relay1,Sensor1,200,1.5,5,2.1,OK
+W5,Battery,ECU,1000,0.8,12,3.0,OK
+W6,ECU,Ground,300,0.8,0,2.0,OK
+W7,Battery,Relay1,1600,50,12,0.2,OK
